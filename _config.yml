@@ -23,7 +23,7 @@ repository: "cmolinas5/cmolinas5.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar: "profile2.jpeg"
+  avatar: "profile.jpg"
   name: "Carlos Molina"
   pronouns:
   bio: "PhD Student, Department of Economics"
