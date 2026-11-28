@@ -15,7 +15,7 @@ redirect_from:
             border-radius:8px;
             margin-bottom:30px;">
 
-I am a first-year PhD student in Economics at the University of Wisconsin–Madison. My research interests are in monetary economics, international macroeconomics, and time series econometrics.
+I am a first-year PhD student in Economics at the University of Wisconsin–Madison. My research interests are in Macroeconomics, International Finance, and time series econometrics.
 
 Before joining UW–Madison, I worked as a Senior Analyst at the Central Bank of Chile. My work focused on macroeconomic forecasting, monetary policy analysis, DSGE models, inflation forecasting, and applied macroeconomic research.
 
