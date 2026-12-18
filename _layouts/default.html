@@ -9,6 +9,7 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.profile_home %}<link rel="stylesheet" href="{{ "/assets/css/profile-home.css" | relative_url }}">{% endif %}
   </head>
 
   <body>
