@@ -1,0 +1,41 @@
+/* Loaded only on the About page, after the AcademicPages theme. */
+:root { --profile-accent: #176578; --profile-ink: #23394a; --profile-rule: #dce4e7; }
+html[data-theme="dark"] { --profile-accent: #99dbe8; --profile-ink: #fafafa; --profile-rule: #727d83; }
+body { margin-bottom: 0 !important; padding-bottom: 0; }
+#main, .masthead__inner-wrap, .page__footer footer { max-width: 1110px; }
+.page__footer { position: static; margin-top: 2em; color: var(--global-text-color); }
+.page__footer a, .sidebar a { color: var(--profile-accent); }
+.page__title, .author__name, .profile-home h2, .profile-home strong { color: var(--profile-ink); }
+.page__title { font-size: 1.75em; margin: 0 0 .55em; }
+.profile-home .santiago { width: 100%; height: 196px; display: block; object-fit: cover; object-position: center 10%; border-radius: 7px; margin: 0 0 1.25em; }
+.profile-home p { line-height: 1.6; margin-bottom: .9em; }
+.profile-home strong { font-weight: 600; }
+.profile-links { display: flex; gap: .8em; margin: 1.25em 0 1.6em; }
+.profile-links a { display: inline-block; text-decoration: none; font-size: .88em; font-weight: 600; padding: .6em 1.2em; border-radius: 5px; color: var(--profile-accent); border: 1px solid var(--profile-accent); }
+.profile-links a:first-child { background: var(--profile-accent); color: var(--global-bg-color); }
+.profile-links a:hover, .profile-links a:focus-visible { text-decoration: underline; }
+.profile-home h2 { font-size: 1.2em; border: none; border-top: 1px solid var(--profile-rule); padding: 1em 0 0; margin: 0 0 .65em; }
+.profile-home ul { display: grid; grid-template-columns: 1fr 1fr; padding-left: 1.2em; margin: 0; gap: .4em 1.5em; font-size: .94em; }
+.profile-home li { margin: 0; }
+.profile-home li::marker { color: var(--profile-accent); }
+.author__avatar img { border-radius: 8px; padding: 0; border: 0; object-fit: cover; object-position: center 12%; }
+@media (min-width: 57.8125em) {
+  #main { display: grid; grid-template-columns: 205px minmax(0,1fr); gap: 55px; }
+  #main::before, #main::after { display: none; }
+  #main .sidebar, #main .page { width: auto; padding: 0; margin: 0; float: none; }
+  /* The navigation script sets padding on the fixed sidebar. */
+  #main .sidebar { position: static; height: auto; overflow: visible; padding-top: 0 !important; }
+  .author__avatar img { width: 184px; max-width: 100%; height: 224px; }
+  .author__name { margin-top: .8em; font-size: 1.15em; }
+}
+@media (max-width: 57.8124em) {
+  .author__avatar img { width: 56px; max-width: none; height: 62px; }
+  .author__avatar { width: 56px; }
+  #main { margin-top: 1.2em; }
+  .profile-home .santiago { height: clamp(120px, 27vw, 190px); }
+}
+@media (max-width: 40em) {
+  .profile-home ul { grid-template-columns: 1fr; }
+  .page__title { font-size: 1.45em; }
+}
+.author__urls-wrapper button.btn { color: var(--profile-accent); border-color: currentColor; background: var(--global-bg-color); }
